@@ -27,3 +27,4 @@ logs/
 .release/
 .publish/
 *.before-retention
+!docs/img/*.png
