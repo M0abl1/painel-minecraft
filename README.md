@@ -1,4 +1,5 @@
 # Painel privado do Minecraft
+[![Testes](https://github.com/M0abl1/painel-minecraft/actions/workflows/tests.yml/badge.svg)](https://github.com/M0abl1/painel-minecraft/actions/workflows/tests.yml)
 
 Aplicação independente para o Project Infinity. Interface responsiva em HTML/CSS/JavaScript, API FastAPI e SQLite próprio para auditoria e métricas. Não depende de outros sistemas e não altera o agendamento do FTB Backups 2.
 
